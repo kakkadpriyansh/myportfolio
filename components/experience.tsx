@@ -3,7 +3,7 @@
 import { useRef, useEffect, type ComponentType } from "react"
 import { gsap } from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
-import { FiBriefcase, FiCalendar, FiMapPin, FiUsers, FiAward } from "react-icons/fi"
+import { FiBriefcase, FiCalendar, FiMapPin, FiUsers, FiAward, FiCloud, FiTrendingUp, FiZap, FiCheckSquare, FiShield, FiBookOpen } from "react-icons/fi"
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -30,15 +30,15 @@ type Experience = {
 const experiences: Experience[] = [
   {
     company:     "Tata Consultancy Services",
-    role:        "Software Developer",
+    role:        "Full Stack Developer",
     duration:    "May 2026 – Present",
     location:    "India",
     teamSize:    "500+",
     type:        "Full-time",
     current:     true,
     accentColor: "rgba(34,211,238,1)",
-    description: "Working as a Software Developer at TCS, one of India's largest IT services companies. Developing and maintaining enterprise-grade software solutions, contributing to large-scale projects, and collaborating with cross-functional teams to deliver high-quality production software.",
-    skills:      ["Software Development", "Full-Stack", "Next.js", "React.js", "Node.js", "REST APIs", "CI/CD"],
+    description: "Working on a Google Cloud Platform (GCP) project at TCS, one of India's largest IT services companies, developing and maintaining full-stack applications across frontend and backend, and collaborating with cross-functional teams to deliver production software.",
+    skills:      ["Google Cloud (GCP)", "Full-Stack", "Next.js", "React.js", "Node.js", "REST APIs", "CI/CD"],
   },
   {
     company:     "Bharat Edge Services Pvt Ltd",
@@ -77,10 +77,21 @@ const experiences: Experience[] = [
 ]
 
 const achievements = [
-  { icon: "🏆", text: "Completed IBM Cybersecurity Course with Distinction", color: "rgba(251,191,36,0.15)" },
-  { icon: "🚀", text: "Built SAT Preparation adaptive learning platform", color: "rgba(34,211,238,0.1)" },
-  { icon: "💼", text: "Successfully completed multiple professional roles", color: "rgba(52,211,153,0.1)" },
-  { icon: "🎯", text: "Specialized in full-stack production deployments", color: "rgba(139,92,246,0.1)" },
+  { Icon: FiCloud       as IC, text: "Google Cloud Certified: Associate Cloud Engineer (2026)",                  rgb: "66,133,244"  },
+  { Icon: FiTrendingUp  as IC, text: "Shipped 15+ production projects for clients in India, the USA and Italy", rgb: "34,211,238"  },
+  { Icon: FiZap         as IC, text: "Cut a daily pricing job from 3h 10m to under 3 minutes (Biloak)",         rgb: "234,179,8"   },
+  { Icon: FiCheckSquare as IC, text: "Wrote 480 integration tests for a call-centre CRM (Sales Dialer)",        rgb: "52,211,153"  },
+  { Icon: FiShield      as IC, text: "Completed IBM Cybersecurity Course with Distinction",                     rgb: "251,191,36"  },
+  { Icon: FiBookOpen    as IC, text: "Built a SAT Preparation adaptive learning platform",                      rgb: "139,92,246"  },
+]
+
+const certifications = [
+  { name: "Associate Cloud Engineer",              issuer: "Google Cloud",            date: "Sep 2026" },
+  { name: "Introduction to Front-End Development", issuer: "Meta",                    date: "Mar 2024" },
+  { name: "Programming for Everybody (Python)",    issuer: "University of Michigan",  date: "Feb 2025" },
+  { name: "Introduction to HTML5",                 issuer: "University of Michigan",  date: "Mar 2022" },
+  { name: "Introduction to Cybersecurity",         issuer: "Cisco Networking Academy",date: "Jun 2024" },
+  { name: "Introduction to Cybersecurity Careers", issuer: "IBM",                     date: "Apr 2024" },
 ]
 
 export default function Experience() {
@@ -138,7 +149,7 @@ export default function Experience() {
 
         {/* ── Header ── */}
         <div ref={headerRef} className="mb-20 relative">
-          <span className="section-ghost-number select-none">03</span>
+          <span className="section-ghost-number select-none">05</span>
           <div className="relative z-10">
             <div className="section-label">Career Path</div>
             <h2 className="section-heading text-white mt-2">
@@ -283,14 +294,36 @@ export default function Experience() {
             {achievements.map((a, i) => (
               <div
                 key={i}
-                className="flex items-start gap-4 p-5 rounded-xl transition-all duration-300 hover:-translate-y-1 group"
-                style={{
-                  background: a.color,
-                  border: "1px solid rgba(255,255,255,0.06)",
-                }}
+                className="flex items-center gap-4 p-5 rounded-xl transition-all duration-300 hover:-translate-y-1 group"
+                style={{ background: "rgba(10,10,15,0.8)", border: "1px solid rgba(255,255,255,0.06)" }}
               >
-                <span className="text-2xl flex-shrink-0 group-hover:scale-125 transition-transform duration-300">{a.icon}</span>
+                <span
+                  className="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-hover:scale-110"
+                  style={{ background: `rgba(${a.rgb},0.1)`, border: `1px solid rgba(${a.rgb},0.25)`, color: `rgb(${a.rgb})` }}
+                >
+                  <a.Icon className="w-5 h-5" />
+                </span>
                 <p className="text-sm text-gray-300 leading-relaxed">{a.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* ── Certifications ── */}
+        <div className="mt-16">
+          <div className="flex items-center gap-3 mb-8">
+            <span style={{ color: "rgba(139,92,246,1)", display: "flex" }}><AwardIcon className="w-5 h-5" /></span>
+            <h3 className="text-xl font-bold text-white">Certifications</h3>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {certifications.map(c => (
+              <div
+                key={c.name}
+                className="p-5 rounded-xl transition-all duration-300 hover:-translate-y-1"
+                style={{ background: "rgba(10,10,15,0.8)", border: "1px solid rgba(255,255,255,0.06)" }}
+              >
+                <p className="text-sm font-semibold text-white leading-snug">{c.name}</p>
+                <p className="text-xs text-gray-500 mt-1.5">{c.issuer} · {c.date}</p>
               </div>
             ))}
           </div>

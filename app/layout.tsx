@@ -26,13 +26,21 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL('https://kakkadpriyansh.in'),
   title: {
-    default: "Priyansh Kakkad - Full-Stack Developer",
+    default: "Priyansh Kakkad - Full-Stack Developer for Hire | Next.js, SaaS & CRM",
     template: "%s | Priyansh Kakkad"
   },
-  description: "Portfolio of Priyansh Kakkad, a passionate full-stack developer specializing in ASP.NET, Next.js, MongoDB, and modern web technologies.",
+  description: "Priyansh Kakkad is a freelance full-stack developer (Next.js, React, Node.js) and Google Cloud certified engineer building SaaS products, CRMs, e-commerce stores and AI automation for businesses worldwide.",
   keywords: [
     "Priyansh Kakkad", 
     "Full-Stack Developer", 
+    "Freelance Full-Stack Developer India",
+    "Hire Next.js Developer",
+    "SaaS Development",
+    "CRM Development",
+    "E-commerce Developer",
+    "AI Voice Agent Developer",
+    "Flutter Developer",
+    "Google Cloud Certified", 
     "Next.js", 
     "React", 
     "Web Development", 
@@ -55,7 +63,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://kakkadpriyansh.in",
     title: "Priyansh Kakkad - Full-Stack Developer",
-    description: "Portfolio of Priyansh Kakkad, a passionate full-stack developer specializing in ASP.NET, Next.js, MongoDB, and modern web technologies.",
+    description: "Priyansh Kakkad is a freelance full-stack developer (Next.js, React, Node.js) and Google Cloud certified engineer building SaaS products, CRMs, e-commerce stores and AI automation for businesses worldwide.",
     siteName: "Priyansh Kakkad Portfolio",
     images: [
       {
@@ -69,7 +77,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Priyansh Kakkad - Full-Stack Developer",
-    description: "Portfolio of Priyansh Kakkad, a passionate full-stack developer.",
+    description: "Freelance full-stack developer building SaaS, CRMs, e-commerce and AI apps. 15+ projects shipped.",
     creator: "@kakkadpriyansh",
     images: ["/images/myphoto.jpg"],
   },
@@ -102,7 +110,7 @@ const jsonLd = {
   "@type": "Person",
   "name": "Priyansh Kakkad",
   "url": "https://kakkadpriyansh.in",
-  "jobTitle": "Software Developer",
+  "jobTitle": "Full-Stack Developer",
   "sameAs": [
     "https://github.com/kakkadpriyansh",
     "https://linkedin.com/in/kakkadpriyansh",

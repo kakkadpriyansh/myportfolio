@@ -8,7 +8,10 @@ import {
   SiNodedotjs, SiExpress, SiPython, SiDotnet,
   SiMongodb, SiMysql,
   SiGit, SiGithub, SiPostman, SiFigma, SiNginx, SiJsonwebtokens, SiGnubash,
+  SiPostgresql, SiRedis, SiMariadb, SiFlutter, SiWebrtc, SiFirebase, SiGooglecloud,
+  SiStripe, SiDocker, SiTwilio, SiFramer, SiVercel,
 } from "react-icons/si"
+import { FaAws } from "react-icons/fa"
 import type { ComponentType } from "react"
 
 gsap.registerPlugin(ScrollTrigger)
@@ -40,6 +43,7 @@ const categories: Category[] = [
       { name: "HTML5",      Icon: SiHtml5      as IconComp, color: "#e34f26" },
       { name: "CSS3",       Icon: SiCss3       as IconComp, color: "#1572b6" },
       { name: "TailwindCSS",Icon: SiTailwindcss as IconComp, color: "#06b6d4" },
+      { name: "Framer Motion", Icon: SiFramer  as IconComp, color: "#0055ff" },
     ],
   },
   {
@@ -51,16 +55,41 @@ const categories: Category[] = [
       { name: "Python",      Icon: SiPython    as IconComp, color: "#3776ab" },
       { name: ".NET Core",   Icon: SiDotnet    as IconComp, color: "#5c2d91" },
       { name: "REST APIs",   color: "#22d3ee" },
+      { name: "BullMQ Queues", color: "#dc382d" },
     ],
   },
   {
     id: "database",
     label: "Database",
     skills: [
-      { name: "MongoDB",     Icon: SiMongodb as IconComp, color: "#4db33d" },
-      { name: "MySQL",       Icon: SiMysql   as IconComp, color: "#4479a1" },
+      { name: "MongoDB",     Icon: SiMongodb    as IconComp, color: "#4db33d" },
+      { name: "PostgreSQL",  Icon: SiPostgresql as IconComp, color: "#4169e1" },
+      { name: "MySQL",       Icon: SiMysql      as IconComp, color: "#4479a1" },
+      { name: "MariaDB",     Icon: SiMariadb    as IconComp, color: "#c0765a" },
+      { name: "Redis",       Icon: SiRedis      as IconComp, color: "#dc382d" },
       { name: "MS SQL",      color: "#cc2927" },
-      { name: "Redis",       color: "#dc382d" },
+    ],
+  },
+  {
+    id: "mobile",
+    label: "Mobile & Realtime",
+    skills: [
+      { name: "Flutter",       Icon: SiFlutter  as IconComp, color: "#02569b" },
+      { name: "WebRTC",        Icon: SiWebrtc   as IconComp, color: "#ffffff" },
+      { name: "Firebase FCM",  Icon: SiFirebase as IconComp, color: "#ffca28" },
+      { name: "Twilio",        Icon: SiTwilio   as IconComp, color: "#f22f46" },
+    ],
+  },
+  {
+    id: "cloud",
+    label: "Cloud & Payments",
+    skills: [
+      { name: "Google Cloud",  Icon: SiGooglecloud as IconComp, color: "#4285f4" },
+      { name: "AWS",           Icon: FaAws         as IconComp, color: "#ff9900" },
+      { name: "Docker",        Icon: SiDocker      as IconComp, color: "#2496ed" },
+      { name: "Vercel",        Icon: SiVercel      as IconComp, color: "#ffffff" },
+      { name: "Stripe",        Icon: SiStripe      as IconComp, color: "#635bff" },
+      { name: "Razorpay",      color: "#3395ff" },
     ],
   },
   {
@@ -84,9 +113,11 @@ const categories: Category[] = [
 // Marquee strip (extra tools)
 const tools = [
   "GitHub Actions", "VPS Hosting", "C-Panel", "DNS Management", "SSL Certificates",
-  "PM2", "Nginx Proxy", "XAMPP", "VS Code", "Visual Studio", "Vercel", "MongoDB Atlas",
+  "PM2", "Nginx Proxy", "VS Code", "Vercel", "MongoDB Atlas", "Google Cloud", "AWS EC2",
+  "WhatsApp Automation", "RAG Pipelines", "Recharts", "i18n", "Integration Testing",
   "GitHub Actions", "VPS Hosting", "C-Panel", "DNS Management", "SSL Certificates",
-  "PM2", "Nginx Proxy", "XAMPP", "VS Code", "Visual Studio", "Vercel", "MongoDB Atlas",
+  "PM2", "Nginx Proxy", "VS Code", "Vercel", "MongoDB Atlas", "Google Cloud", "AWS EC2",
+  "WhatsApp Automation", "RAG Pipelines", "Recharts", "i18n", "Integration Testing",
 ]
 
 export default function Skills() {
@@ -118,7 +149,7 @@ export default function Skills() {
 
         {/* ── Header ── */}
         <div ref={headerRef} className="mb-20 relative">
-          <span className="section-ghost-number select-none">02</span>
+          <span className="section-ghost-number select-none">04</span>
           <div className="relative z-10">
             <div className="section-label">Tech Stack</div>
             <h2 className="section-heading text-white mt-2">
@@ -158,7 +189,7 @@ export default function Skills() {
         </div>
 
         {/* ── Skills Grid ── */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 mb-16 min-h-[220px]">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 mb-16 min-h-[220px] content-start items-start">
           {activeCategory.skills.map((skill, i) => (
             <div
               key={skill.name}

@@ -16,8 +16,9 @@ const MailIcon        = FiMail        as IC
 
 const navLinks = [
   { label: "About",      href: "#about"      },
-  { label: "Skills",     href: "#skills"     },
+  { label: "Services",   href: "#services"   },
   { label: "Projects",   href: "#projects"   },
+  { label: "Skills",     href: "#skills"     },
   { label: "Experience", href: "#experience" },
   { label: "Contact",    href: "#contact"    },
 ]

@@ -40,7 +40,7 @@ const contactInfo = [
   {
     Icon: MapPinIcon,
     title: "Location",
-    value: "India",
+    value: "India · Working with clients worldwide",
     href: "#",
     accentRgb: "139,92,246",
   },
@@ -213,7 +213,7 @@ export default function Contact() {
 
         {/* ── Header ── */}
         <div ref={headerRef} className="mb-20 relative">
-          <span className="section-ghost-number select-none">05</span>
+          <span className="section-ghost-number select-none">06</span>
           <div className="relative z-10 text-center">
             <div className="section-label justify-center">Get In Touch</div>
             <h2 className="section-heading text-white mt-2">
@@ -221,7 +221,7 @@ export default function Contact() {
               <span className="gradient-text-cyan">great</span>
             </h2>
             <p className="text-gray-500 mt-4 max-w-lg mx-auto text-base">
-              Have a project in mind or just want to say hi? I'd love to hear from you.
+              Need a website, SaaS product, CRM or AI tool built? Tell me about your project and I'll get back to you with a plan and a quote.
             </p>
           </div>
         </div>

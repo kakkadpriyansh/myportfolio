@@ -17,8 +17,9 @@ const LinkedinIcon = FiLinkedin as IconComponent
 const routes = [
   { href: "#home",       label: "Home" },
   { href: "#about",      label: "About" },
-  { href: "#skills",     label: "Skills" },
+  { href: "#services",   label: "Services" },
   { href: "#projects",   label: "Projects" },
+  { href: "#skills",     label: "Skills" },
   { href: "#experience", label: "Experience" },
   { href: "#contact",    label: "Contact" },
 ]

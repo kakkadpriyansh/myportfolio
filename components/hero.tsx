@@ -2,7 +2,7 @@
 
 import Image from "next/image"
 import { useEffect, useRef, useState, type ComponentType } from "react"
-import { FiDownload, FiMessageCircle, FiGithub, FiLinkedin, FiInstagram, FiArrowDown } from "react-icons/fi"
+import { FiDownload, FiMessageCircle, FiGithub, FiLinkedin, FiInstagram, FiArrowDown, FiGrid } from "react-icons/fi"
 import gsap from "gsap"
 
 type IconComponent = ComponentType<{ className?: string }>
@@ -12,6 +12,7 @@ const GithubIcon       = FiGithub        as IconComponent
 const LinkedinIcon     = FiLinkedin      as IconComponent
 const InstagramIcon    = FiInstagram     as IconComponent
 const ArrowDownIcon    = FiArrowDown     as IconComponent
+const GridIcon         = FiGrid          as IconComponent
 
 const techBadges = [
   { label: "Next.js",    color: "#fff",    bg: "rgba(255,255,255,0.06)" },
@@ -24,7 +25,7 @@ const techBadges = [
 
 const stats = [
   { value: "2+",  label: "Years Exp." },
-  { value: "10+", label: "Projects"   },
+  { value: "15+", label: "Projects"   },
   { value: "4",   label: "Companies"  },
 ]
 
@@ -44,10 +45,10 @@ export default function Hero() {
   const titleRef   = useRef<HTMLHeadingElement>(null)
 
   const roles = [
-    "Software Developer",
     "Full-Stack Developer",
-    "Next.js Specialist",
-    "React.js Expert",
+    "Next.js & React Specialist",
+    "SaaS & CRM Builder",
+    "AI Automation Developer",
   ]
 
   // Typewriter effect
@@ -114,9 +115,17 @@ export default function Hero() {
           {/* ── Left: Text ── */}
           <div ref={leftRef} className="space-y-8">
             {/* Label */}
-            <div className="section-label">
-              <span>Hello World</span>
-            </div>
+            <a
+              href="#contact"
+              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold"
+              style={{ background: "rgba(52,211,153,0.1)", color: "#34d399", border: "1px solid rgba(52,211,153,0.25)" }}
+            >
+              <span className="relative flex w-2 h-2">
+                <span className="absolute inset-0 rounded-full bg-emerald-400 ping-slow" />
+                <span className="relative w-2 h-2 rounded-full bg-emerald-400" />
+              </span>
+              Available for freelance projects
+            </a>
 
             {/* Name */}
             <div className="space-y-2">
@@ -146,30 +155,34 @@ export default function Hero() {
               className="text-gray-400 text-lg leading-relaxed max-w-lg"
               style={{ fontFamily: "var(--font-geist), -apple-system, BlinkMacSystemFont, sans-serif" }}
             >
-              Software Developer at TCS. Next.js &amp; React.js specialist with strong experience
-              building fast, scalable, and SEO-optimized web applications. Skilled in CI/CD,
-              VPS deployment, and full-stack architecture.
+              I build SaaS products, CRMs, e-commerce stores and AI-powered apps that businesses
+              actually run on. 15+ projects shipped for clients in India, the USA and Europe.
+              Full Stack Developer at TCS and Google Cloud certified.
             </p>
 
             {/* CTA Buttons */}
             <div className="flex flex-wrap gap-4">
               <a
-                href="https://drive.google.com/file/d/1GEOb_WIpoR8rAIOh0jhEftqGMLZNnBqk/view?usp=sharing"
+                href={"https://wa.me/917984079603?text=" + encodeURIComponent("Hi Priyansh, I'd like to discuss a project.")}
                 target="_blank"
                 rel="noreferrer"
                 className="btn-primary"
               >
-                <DownloadIcon className="w-5 h-5" />
-                Download Resume
+                <MessageIcon className="w-5 h-5" />
+                Start a Project
+              </a>
+              <a href="#projects" className="btn-secondary">
+                <GridIcon className="w-5 h-5" />
+                View My Work
               </a>
               <a
-                href="https://wa.me/917984079603"
+                href="https://drive.google.com/file/d/1ouYOysr7KZZ1mk8IyXobjuAiope8mdOz/view?usp=sharing"
                 target="_blank"
                 rel="noreferrer"
                 className="btn-secondary"
               >
-                <MessageIcon className="w-5 h-5" />
-                Contact Me
+                <DownloadIcon className="w-5 h-5" />
+                Resume
               </a>
             </div>
 

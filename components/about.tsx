@@ -3,7 +3,7 @@
 import { useRef, useEffect, useState, type ComponentType } from "react"
 import { gsap } from "gsap"
 import { ScrollTrigger } from "gsap/ScrollTrigger"
-import { FiCode, FiUsers, FiGlobe, FiArrowRight } from "react-icons/fi"
+import { FiCode, FiUsers, FiGlobe, FiArrowRight, FiAward } from "react-icons/fi"
 import Link from "next/link"
 
 gsap.registerPlugin(ScrollTrigger)
@@ -57,23 +57,23 @@ const highlights = [
     Icon: FiUsers as ComponentType<{ className?: string }>,
     title: "Experience",
     desc: "Full-Stack Development",
-    detail: "3 companies · 2+ years",
+    detail: "4 companies · 2+ years",
     accent: "rgba(139,92,246,0.15)",
     border: "rgba(139,92,246,0.2)",
   },
   {
     Icon: FiGlobe as ComponentType<{ className?: string }>,
-    title: "Global Mindset",
-    desc: "Remote Ready",
-    detail: "Collaborating across time zones",
+    title: "Global Clients",
+    desc: "India · USA · Italy",
+    detail: "Remote-ready, any time zone",
     accent: "rgba(52,211,153,0.15)",
     border: "rgba(52,211,153,0.2)",
   },
   {
-    Icon: FiUsers as ComponentType<{ className?: string }>,
-    title: "Interests",
-    desc: "Exploration & Travel",
-    detail: "Outdoor adventures & new tech",
+    Icon: FiAward as ComponentType<{ className?: string }>,
+    title: "Certified",
+    desc: "Google Cloud Associate Cloud Engineer",
+    detail: "Issued Sep 2026",
     accent: "rgba(244,63,94,0.15)",
     border: "rgba(244,63,94,0.2)",
   },
@@ -81,9 +81,9 @@ const highlights = [
 
 const stats = [
   { target: 2,  suffix: "+", label: "Years Experience" },
-  { target: 10, suffix: "+", label: "Projects Built"   },
-  { target: 3,  suffix: "",  label: "Companies Worked" },
-  { target: 15, suffix: "+", label: "Technologies Used" },
+  { target: 15, suffix: "+", label: "Projects Shipped" },
+  { target: 4,  suffix: "",  label: "Companies Worked" },
+  { target: 30, suffix: "+", label: "Technologies Used" },
 ]
 
 export default function About() {
@@ -173,17 +173,18 @@ export default function About() {
                   className="text-gray-400 leading-relaxed text-base"
                   style={{ fontFamily: "var(--font-geist), -apple-system, BlinkMacSystemFont, sans-serif", fontSize: "1.05rem", lineHeight: "1.8" }}
                 >
-                  I'm a Computer Engineering graduate with a deep passion for creating innovative web
-                  applications. My journey involves solving complex problems through elegant code and
-                  building user-centric digital experiences that make a real difference.
+                  I'm a full-stack developer who builds software businesses actually run on: a real estate
+                  CRM with GPS-verified site visits, an AI voice platform handling 1,000+ calls a day, and a
+                  jewellery configurator that prices from 667,000+ live diamonds. I care about the result, not
+                  just the code: faster pages, fewer manual tasks and more enquiries.
                 </p>
                 <p
                   className="text-gray-400 leading-relaxed text-base"
                   style={{ fontFamily: "var(--font-geist), -apple-system, BlinkMacSystemFont, sans-serif", fontSize: "1.05rem", lineHeight: "1.8" }}
                 >
-                  From architecting scalable backends to crafting immersive frontends with GSAP animations
-                  and Three.js, I love every aspect of the development lifecycle. I'm constantly learning
-                  and adapting to the latest technologies to deliver production-ready solutions.
+                  I handle the whole build myself: UI, backend, database, Android app and deployment on
+                  Google Cloud, AWS or a VPS. You get one point of contact, weekly progress, clean code you
+                  own, and support after launch. By day I'm a Full Stack Developer at TCS.
                 </p>
                 <div className="pt-2">
                   <Link href="#contact">
